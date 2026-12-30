@@ -1,0 +1,18 @@
+{
+  "name": "xKiro Chat",
+  "short_name": "xKiro Chat",
+  "description": "Client de chat pour xKiro : clé API, modèles détectés, limite USD et discussions sauvegardées.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1418",
+  "theme_color": "#0b1418",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

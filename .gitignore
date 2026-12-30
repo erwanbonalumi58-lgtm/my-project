@@ -25,3 +25,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# android / apk
+/android/build/
+/android/assets/www/
+/dist/
